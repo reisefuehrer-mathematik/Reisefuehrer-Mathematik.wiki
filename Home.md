@@ -6,4 +6,4 @@ Das Projekt gliedert sich grob in vier Teile:
 3. Übungsblöcke -- nach Kapitel gruppierte Aufgabenblätter, die das gelesene vertiefen und festigen sollen
 4. Videos, die den wichtigsten Stoff des Buches auf eine andere Weise erläutern sollen (In Planung)
 
-Für mehr Informationen zu den einzelnen Teilprojekten gibt es die Unterseiten [[Buch|buch]], [[Vorbereitungsblätter|vorbereitungsblaetter]], [[Aufgabenblöcke|aufgabenbloecke]] und [[Videos|videos]].
+Für mehr Informationen zu den einzelnen Teilprojekten gibt es die Unterseiten [[Buch|lehrbuch]], [[Vorbereitungsblätter|vorbereitungsblaetter]], [[Aufgabenblöcke|aufgabenbloecke]] und [[Videos|videos]].
