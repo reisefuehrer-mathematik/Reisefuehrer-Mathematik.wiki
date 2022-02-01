@@ -1,12 +1,12 @@
 # Umriss
  1. **Einführung**:
-    - Variablen in ihrer Einsatzweise als Unbekannte einführen
+    - Variablen in ihrer Einsatzweise als Unbekannte
     - Was sind Gleichungen? (mit Balkenwaagen als Analogon)
  2. **Äquivalenzumformungen**:
     - Definition Lösungsmenge
     - Definition Äquivalenz für Gleichungen
     - Positiv- und Negativbeispiele für Äquivalenzumformungen
-    - Kürzungsregel, um Äquivalenzumformungen Addition und Multiplikation zu erhalten (Zusatzwissen: Gruppentheoretische Interpretation)
+    - Kürzungsregel (Zusatzwissen: Gruppentheoretische Interpretation)
  3. **Auflösen linearer Gleichungen**:
     - Schritt-für-Schritt-Algorithmus (Vereinfachen -> Terme mit x nach links -> Dividieren)
     - Lösen des Einführungsbeispiels und generischer Beispiele
@@ -18,6 +18,9 @@
     - Bestimmung des Achsenabschnitts
     - Bestimmung der Steigung
     - Interpolation (Geradengleichungen durch gegebene Punkte)
+ 6. ***Zusatz:* Gruppentheorie**:
+    - Motivation und Definition
+    - Verweis auf Fachliteratur
 
 # Planung
 ``TODO``
