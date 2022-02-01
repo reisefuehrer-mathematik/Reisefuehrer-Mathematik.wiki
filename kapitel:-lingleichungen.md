@@ -9,7 +9,6 @@
     - Kürzungsregel (Zusatzwissen: Gruppentheoretische Interpretation)
  3. **Auflösen linearer Gleichungen**:
     - Schritt-für-Schritt-Algorithmus (Vereinfachen -> Terme mit x nach links -> Dividieren)
-    - Lösen des Einführungsbeispiels und generischer Beispiele
  4. **Auflösen linearer Ungleichungen**:
     - Feststellen, dass Multiplikation mit x<0 keine Äquivalenzumformung mehr ist
  5. **Geradengleichungen**:
