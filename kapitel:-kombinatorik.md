@@ -1,5 +1,5 @@
 # Umriss
- 1. **Einführung**: In der Mathematik ist es wichtig, Ereignisse zu zählen (Beispiel: Wahrscheinlichkeitsrechnung?) &rarr; Nicht immer einfach $rarr; Kombinatorik zum systematischen Zählen
+ 1. **Einführung**: In der Mathematik ist es wichtig, Ereignisse zu zählen (Beispiel: Wahrscheinlichkeitsrechnung?) &rarr; Nicht immer einfach &rarr; Kombinatorik zum systematischen Zählen
  2. **Permutationen**:
     - Permutationen als "Mischen" (Weiterführendes Wissen: Permutation als bijektive Fkt)
     - Symmetrische Gruppe
