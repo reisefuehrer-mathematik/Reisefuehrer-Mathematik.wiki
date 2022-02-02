@@ -18,7 +18,7 @@
     - Ringschluss
     - Kettenschluss
 
-# Planung
+# Planung:
    -Wahrheitstabellen abschließen (Polish + Weiteres Beispiel einer Wahrheitstabelle + InANutShell fertigstellen)
    -Äquivalenzumformungen
    -Beweistechniken
