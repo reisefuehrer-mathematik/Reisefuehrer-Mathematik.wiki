@@ -18,8 +18,8 @@
     - Ringschluss
     - Kettenschluss
 
-# Planung:
-   -Wahrheitstabellen abschließen (Polish + Weiteres Beispiel einer Wahrheitstabelle + InANutShell fertigstellen)
-   -Äquivalenzumformungen
-   -Beweistechniken
-   -Irgendwo das Rätsel mit dem Zauberer aus der Einleitung mit Wahrheitstabellen lösen
+# Planung
+   - Wahrheitstabellen abschließen (Polish + Weiteres Beispiel einer Wahrheitstabelle + InANutShell fertigstellen)
+   - Äquivalenzumformungen
+   - Beweistechniken
+   - Irgendwo das Rätsel mit dem Zauberer aus der Einleitung mit Wahrheitstabellen lösen
