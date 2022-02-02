@@ -1,5 +1,6 @@
 # Umriss
- 1. **Einführung**: Rein logische Argumentation ist Wesen der Mathematik. Die Grundlagen mathematischer Logik werden hier eingeführt
+ 1. **Einführung**: Logische Argumentation ist Wesen der Mathematik. Die Grundlagen mathematischer Logik werden hier eingeführt
+    - Motivation für die Aussagenlogik
     - Definition einer Aussage
  2. **Aussagen in der Mathematik**:
     - Konnektoren
