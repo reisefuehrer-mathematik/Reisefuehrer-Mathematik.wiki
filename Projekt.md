@@ -1,0 +1,28 @@
+# Arbeitsumgebung aufsetzen und kompilieren
+Wenn du das Projekt selbst kompilieren und bearbeiten möchtest, solltest du deine Arbeitsumgebung entsprechend aufsetzen.
+Hier findest du sowohl die minimalen Requirements als auch empfohlene Tools.
+Insbesondere benötigst du in jedem Fall texlive (<https://tug.org/texlive/>). Wir haben MiKTeX nicht getestet.
+Es ist möglich aber nicht garantiert, dass es funktioniert.
+
+## VSCode (Empfohlen) ``TODO: Ja?``
+Benötigt:
+ 1. VSCode (<https://code.visualstudio.com/Download>)
+ 1. Die Extension `james-yu.latex-workshop` (in VSCode unter `View > Extensions` nach der Extension suchen)
+Kompilieren:
+ 1. Öffne die Datei, die du kompilieren möchtest
+ 2. `Strg+Shift+P > LaTeX Workshop: Build with recipe > pdflatex ➞ bibtex ➞ pdflatexd × 2`
+ 3. Wenn du gefragt wirst `TODO`
+ 4. Die kompilierte PDF liegt in `out/<pfad>/<dateiname>.pdf` wobei `<pfad>/<dateiname>.tex` die geöffnete Datei ist.
+
+## Makefile
+Benötigt:
+ 1. Gnu Make: `TODO: Instruktionen`
+Kompilieren:
+ 1. `make book` aus dem root-Verzeichnis des Repos aufrufen
+ 2. Das Kompilat liegt in dem Verzeichnis `out`
+
+## Andere (TeXworks, Texmaker, ...)
+`TODO: Instruktionen`
+
+# Projektstruktur
+`TODO`
