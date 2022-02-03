@@ -8,6 +8,7 @@ Es ist möglich aber nicht garantiert, dass es funktioniert.
 Benötigt:
  1. VSCode (<https://code.visualstudio.com/Download>)
  1. Die Extension `james-yu.latex-workshop` (in VSCode unter `View > Extensions` nach der Extension suchen)
+
 Kompilieren:
  1. Öffne die Datei, die du kompilieren möchtest
  2. `Strg+Shift+P > LaTeX Workshop: Build with recipe > pdflatex ➞ bibtex ➞ pdflatexd × 2`
@@ -17,6 +18,7 @@ Kompilieren:
 ## Makefile
 Benötigt:
  1. Gnu Make: `TODO: Instruktionen`
+
 Kompilieren:
  1. `make book` aus dem root-Verzeichnis des Repos aufrufen
  2. Das Kompilat liegt in dem Verzeichnis `out`
