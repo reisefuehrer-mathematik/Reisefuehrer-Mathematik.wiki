@@ -11,7 +11,7 @@ Benötigt:
 Kompilieren:
  1. Öffne die Datei, die du kompilieren möchtest
  2. `Strg+Shift+P > LaTeX Workshop: Build with recipe > pdflatex ➞ bibtex ➞ pdflatexd × 2`
- 3. Wenn du gefragt wirst `TODO`
+ 3. Wenn du gefragt wirst `Which file to build?` wähle `Subfiles package root file`
  4. Die kompilierte PDF liegt in `out/<pfad>/<dateiname>.pdf` wobei `<pfad>/<dateiname>.tex` die geöffnete Datei ist.
 
 ## Makefile
