@@ -25,4 +25,14 @@ Kompilieren:
 `TODO: Instruktionen`
 
 # Projektstruktur
+Die Ordnerstruktur ist so gewählt, dass sie die Projektstruktur nachempfindet.
+## Buch
+`TODO`
+
+## Aufgabenblöcke
+Aufgabenblöcke zu den jeweiligen Kapitel finden sich im Ordner `aufgabenbloecke`. Hier liegt eine Datei mit dem Namen des Kapitels,
+die das Gesamtdokument für den Aufgabenblock bildet. In dem Ordner, der ebenfalls den Namen des Kapitels trägt, findet man dann die
+Aufgaben selbst nach den Vorbereitungsblättern gruppiert.
+_Zum Beispiel_ ist der Aufgabenblock zum Kapitel Abbildungen in `aufgabenbloecke/abbildungen.tex` definiert. Diese fasst allerdings
+lediglich die Dateien `aufgabenbloecke/abbildungen/blattXX.tex` zusammen.
 `TODO`
