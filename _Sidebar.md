@@ -1,5 +1,9 @@
 # Allgemein
  * [[Einführung zum Projekt|Projekt]]
+ * [[Buch|Lehrbuch]]
+ * [[Vorbereitungsblätter|Vorbereitungsblätter]]
+ * [[Übungsblätter|Übungsblätter]]
+ * [[Videos|Videos]]
 # Lehrbuch
  01. [[Grundrechenarten\|kapitel: grundrechenarten]]
  02. [[Teilbarkeit\|kapitel: teilbarkeit]]
