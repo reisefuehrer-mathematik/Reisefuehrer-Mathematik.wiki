@@ -1,5 +1,5 @@
 # Allgemein
- * [[Projektstruktur | Einführung zum Projekt]]
+ * [[Einführung zum Projekt|Projekt]]
 # Lehrbuch
  01. [[Grundrechenarten\|kapitel: grundrechenarten]]
  02. [[Teilbarkeit\|kapitel: teilbarkeit]]
