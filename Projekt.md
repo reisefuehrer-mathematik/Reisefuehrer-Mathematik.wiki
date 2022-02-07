@@ -23,7 +23,7 @@ Kompilieren:
  1. `make book` aus dem root-Verzeichnis des Repos aufrufen
  2. Das Kompilat liegt in dem Verzeichnis `out`
 
-## Andere (TeXworks, Texmaker, ...)
+## Andere (TeXworks, Texmaker, TeXstudio, ...)
 `TODO: Instruktionen`
 
 # Projektstruktur
