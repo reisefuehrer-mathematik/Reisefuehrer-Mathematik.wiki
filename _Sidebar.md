@@ -33,3 +33,5 @@
  26. [[Integralrechnung\|kapitel: integrale]]
  27. [[Vektorrechnung\|kapitel: vektoren]]
  28. [[Zufallsvariablen und Verteilungen\|kapitel: zufall]]
+# Für Autoren
+ - [[Code Guidelines|Code-Guidelines]]
