@@ -6,6 +6,16 @@ Befehl | Beschreibung
 `\enquote{<text>}` | Setzt den Parameter-Text in Anführungszeichen.
 `\vec{v}` | Setzt einen Vektor mit einem Pfeil drüber.
 
+## Mengen
+Befehl      | Menge
+------------|------
+`\Natural`  | ℕ
+`\Integer`  | ℤ
+`\Rational` | ℚ
+`\Real`     | ℝ
+`\Complex`  | ℂ
+`\Prime`    | ℙ
+
 # Relevante Environment
 Environment | Beschreibung             | Beispiel
 ------------|--------------------------|---------
