@@ -19,12 +19,47 @@ Rolle                   | Beschreibung
 [Autor](#autor)         | Autoren schreiben die Inhalte des Buches und denken sich die Aufgaben dazu aus. Du kannst entweder ein (Unter-/) Kapitel für dich selbst übernehmen oder mit anderen Autoren zusammen arbeiten.
 
 ### Lehrer
-``TODO``
+Mögliche Aufgaben:
+ * Feedback zu Kapitelplanung geben (für die geplanten Inhalte siehe [[hier|Lehrbuch]])
+ * Beratung während des Schreibens
+ * Über den neuesten Release lesen und Probleme mit den aktuellen Erläuterungen ansprechen
+     - Was ist noch nicht gut genug erklärt?
+     - Was ist zu ausführlich erklärt?
+     - Was ist zu abstrakt / nicht anschaulich genug?
+     - In welchen Bereichen könnten Schüler Probleme beim lesen haben (z. B. zu schwere Sprache oder fälschlich vorausgesetztes Wissen)
+     - ...
+ * Aufgaben in den Aufgabenblöcken schwer / leichter als angemerkt
+ * Aufgaben in den Aufgabenblöcken üben den gelehrten Stoff nicht gut genug / zu ausführlich
+ * Aufgaben der Vorbereitungsblätter unpassend / eine sinnvolle Aufgabe fehlt zu einem bestimmten Punkt
+ * Feedback darüber, ob der gewählte Aufgabentyp (Freitext, Lückentext, Ankreuzaufgabe, ...) für jeweilige Vorbereitungsaufgaben passend ist
+
+Relevante Links:
+ * [[Wie merke ich Fehler/Probleme/Ideen an? | Anmerkungen]]
 
 ### Korrektor
-``TODO``
+Mögliche Aufgaben:
+ * Über den neuesten Release lesen und Probleme mit den Texten ansprechen
+     - Rechtschreib- und Grammatikfehler
+     - Verwendet ein Kapitel Vorwissen, dass in den Kapiteln davor noch nicht eingeführt wurde?
+     - Fehlerhafte Verweise
+     - ...
+Relevante Links:
+ * [[Wie merke ich Fehler/Probleme/Ideen an? | Anmerkungen]]
 
 ### Autor
+Mögliche Aufgaben:
+ * Entwurf und Planung von Kapiteln
+ * Ausformulierung geplanter Kapitel (bzw. Unterkapitel) -- dies geht alleine oder in einem Team
+ * Anmerkungen der Korrektoren und Lehrer prüfen und einpflegen (ggf. unter Absprache mit andern Autoren)
+ * Stellen von sinnvollen Aufgaben für die Vorbereitungsblätter (typischer Weise nachdem das entsprechende Kapitel geschrieben und Reviewed wurde)
+ * Stellen von Aufgaben für die Aufgabenblöcke (typischer Weise nachdem das entsprechende Kapitel geschrieben und Reviewed wurde)
+Relevante Links:
+ * [Wie setze ich meine Arbeitsumgebung auf?](#arbeitsumgebung-aufsetzen-und-kompilieren)
+ * [Erste Schritte, wenn die Arbeitsumgebung aufgesetzt ist](#erste-schritte)
+ * [Woher weiß ich, woran ich arbeiten kann?]()
+ * [Wie ist das Projekt strukturiert?](#projektstruktur)
+ * [[Code Guidelines | Code-Guidelines]]
+
 #### Arbeitsumgebung aufsetzen und kompilieren
 Wenn du das Projekt selbst kompilieren und bearbeiten möchtest, solltest du deine Arbeitsumgebung entsprechend aufsetzen.
 Hier findest du sowohl die minimalen Requirements als auch empfohlene Tools.
