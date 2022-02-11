@@ -43,6 +43,7 @@ Mögliche Aufgaben:
      - Verwendet ein Kapitel Vorwissen, dass in den Kapiteln davor noch nicht eingeführt wurde?
      - Fehlerhafte Verweise
      - ...
+
 Relevante Links:
  * [[Wie merke ich Fehler/Probleme/Ideen an? | Anmerkungen]]
 
@@ -53,6 +54,7 @@ Mögliche Aufgaben:
  * Anmerkungen der Korrektoren und Lehrer prüfen und einpflegen (ggf. unter Absprache mit andern Autoren)
  * Stellen von sinnvollen Aufgaben für die Vorbereitungsblätter (typischer Weise nachdem das entsprechende Kapitel geschrieben und Reviewed wurde)
  * Stellen von Aufgaben für die Aufgabenblöcke (typischer Weise nachdem das entsprechende Kapitel geschrieben und Reviewed wurde)
+
 Relevante Links:
  * [Wie setze ich meine Arbeitsumgebung auf?](#arbeitsumgebung-aufsetzen-und-kompilieren)
  * [Erste Schritte, wenn die Arbeitsumgebung aufgesetzt ist](#erste-schritte)
