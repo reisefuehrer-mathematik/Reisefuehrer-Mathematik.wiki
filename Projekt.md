@@ -7,11 +7,16 @@ wie es für dich am besten geht, dann kannst du diese Stellen natürlich übersp
 
 
 ## Wie kann ich Helfen?
-Nicht jeder wird auf dieselbe Weise an diesem Projekt arbeiten, daher haben wir die Leitlinien grob geteilt in Authoren, Lehrer, Korrektoren und andere.
-Gehe einfach zu dem Unterkapitel, dass dir entspricht.
-* [Lehrer](#lehrer)
-* [Korrektor](#korrektor)
-* [Autor](#autor)
+Nicht jeder wird auf dieselbe Weise an diesem Projekt arbeiten, daher haben wir die Leitlinien grob geteilt in Autoren, Lehrer, Korrektoren und andere.
+Gehe einfach zu dem Unterkapitel, dass dir entspricht. Wenn du mehrere Rollen übernehmen willst, ist das natürlich auch möglich.
+
+*In **keiner** dieser Rollen erwarten oder gar verlangen wir, dass du regelmäßig Arbeit in das Projekt steckst. Es handelt sich selbstverständlich um ein privates Freizeitprojekt. Aber jedwede Form von Unterstützung ist sehr gerne gesehen.*
+
+Rolle                   | Beschreibung
+------------------------|--------------
+[Lehrer](#lehrer)       | Als Lehrer sind wir gespannt auf deine Erfahrungen damit, den Stoff zu unterrichten. Welche Erklärungen verstehen Schüler, welche eher nicht? Anmerkungen, wenn wir Schulstoff vergessen haben oder unzureichend erklären sollten, sind natürlich ebenfalls gerne gesehen.
+[Korrektor](#korrektor) | Korrektoren können über das Buch und dazugehörige Aufgaben lesen und jedwede Fehler oder Unklarheiten anmerken.
+[Autor](#autor)         | Autoren schreiben die Inhalte des Buches und denken sich die Aufgaben dazu aus. Du kannst entweder ein (Unter-/) Kapitel für dich selbst übernehmen oder mit anderen Autoren zusammen arbeiten.
 
 ### Lehrer
 ``TODO``
