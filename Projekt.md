@@ -65,8 +65,7 @@ Relevante Links:
 #### Arbeitsumgebung aufsetzen und kompilieren
 Wenn du das Projekt selbst kompilieren und bearbeiten möchtest, solltest du deine Arbeitsumgebung entsprechend aufsetzen.
 Hier findest du sowohl die minimalen Requirements als auch empfohlene Tools.
-Insbesondere benötigst du in jedem Fall texlive (<https://tug.org/texlive/>). Wir haben MiKTeX nicht getestet.
-Es ist möglich aber nicht garantiert, dass es funktioniert.
+Insbesondere benötigst du in jedem Fall texlive (<https://tug.org/texlive/>) oder MikTeX (https://miktex.org/).
 
 <table> <tbody> <tr> <td rowspan="2">VSCode<br>(Empfohlen)</td> <td> Benötigt:<br> <ol> <li>VSCode (<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a>)</li> <li>Die Extension <code>james-yu.latex-workshop</code> (in VSCode unter <code>View > Extensions</code> nach der Extension suchen)</li> </ol> </td> </tr> <tr> <td> Kompilieren:<br> <ol> <li>Öffne die Datei, die du kompilieren möchtest</li> <li>Wenn du sie änderst und die Änderungen speicherst, wird sie neu kompiliert.</li> <li>Die kompilierte PDF liegt in <codeout/&lt;pfad&gt;/&lt;dateiname&gt;.pdf</code> wobei <code>&lt;pfad&gt;/&lt;dateiname&gt;.tex</code> die geöffnete Datei ist.</li> </ol> </td> </tr> <tr> <td rowspan="2">Makefile</td> <td> Benötigt:<br> <ol> <li>Gnu Make: <code>TODO: Instruktionen</code></li> </ol> </td> </tr> <tr> <td> Kompilieren:<br> <ol> <li><code>make book</code> aus dem root-Verzeichnis des Repos aufrufen</li> <li>Das Kompilat liegt in dem Verzeichnis <code>out</code></li> </ol> </td> </tr> <tr> <td>Andere</td> <td> Beachte:<br> <ol> <li>Die Umgebungsvariable <code>TEXINPUTS</code> muss das Repo und den Ordner <code>buch</code> beinhalten</li> </ol> </td> </tr> </tbody> </table>
 
