@@ -1,30 +1,31 @@
 # Umriss
-1. **Einführung:** Einführung des Mengenkonzepts anhand von intuitiven Beispielen.
-    + Einführung zunächst nur als Definition durch Aufzählung
-    + Motivation: Hilfsmittel für Abbildungen, Aufzählungen
-2. **Formale Schreibweisen**
+1. **Einführung:** 
+    + Einführung des Mengenkonzepts anhand von intuitiven Beispielen.
+    + Motivation: Spezifizieren, aus welchem Raum Variablen kommen
     + Naive Mengendefinition und Definition durch Eigenschaften
     + Gleichheit von Mengen
-3. **Teilmengen**
-    + Definition
-    + Spezialfälle: Gleichheit und echte Teilmengen
-    + Spezielle Mengen: Leere und Potenzmenge
-4. **Mengenoperationen**
+    + Leere Menge
+2. **Mengenoperationen**
     + Venn-Diagramme
     + Operationen (stets mit Diagrammen, [disjunkte] Vereinigung, Schnitt, [symmetrische] Differenz, Komplement, Rechenregeln)
-5. **Zahlenmengen**
+3. **Teilmengen** (ggf. Fusion mit Abschnitt 2, abhängig von Vorbereitungsblättern)
+    + Spezialfälle: Gleichheit und echte Teilmengen
+    + Potenzmenge (Zusatzaufgabe: Zeigen, dass P(X) für X unendlich überabzählbar ist
+4. **Zahlenmengen**
     + Natürliche Zahlen
     + Ganze Zahlen
     + Rationale Zahlen
-    + Reelle Zahlen (Motivation durch Wurzeln)
+    + Reelle Zahlen (Motivation durch Wurzeln; Beweis dass sqrt(2) irrational ist)
     + Zusammenhang zwischen diesen Mengen (Teilmengen)
-6. **Intervalle**
-7. **Das kartesische Produkt**
+5. **Intervalle**
+    + Offene/Abgeschlossene Mengen
+6. **Das kartesische Produkt**
     + Als Konstruktion neuer Menge; Paarung/Tupel
     + Zusammenhang Koordinatensysteme
-8. **Zusatzwissen**
+7. **Weiterführendes Wissen**
     + Probleme naiver Mengenlehre (Russel'sche Antinomie)
     + Axiomatisierung (Speziell ZFC, damit verbundene Probleme, Buchverweis)
-
+    + Relationen
+    + Beschränktheit, offene/abgeschlossene Mengen, Supremum, Infimum, Maximum, Minimum
 # Planung
 `Todo`
