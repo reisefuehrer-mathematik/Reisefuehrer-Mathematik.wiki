@@ -7,7 +7,7 @@
     + Leere Menge
 2. **Mengenoperationen**
     + Venn-Diagramme
-    + Operationen (stets mit Diagrammen, [disjunkte] Vereinigung, Schnitt, [symmetrische] Differenz, Komplement, Rechenregeln)
+    + Operationen (stets mit Diagrammen, [disjunkte] Vereinigung, Schnitt, Differenz, Komplement --> Pointer: Rechenregeln)
 3. **Teilmengen** (ggf. Fusion mit Abschnitt 2, abhängig von Vorbereitungsblättern)
     + Spezialfälle: Gleichheit und echte Teilmengen
     + Potenzmenge (Zusatzaufgabe: Zeigen, dass P(X) für X unendlich überabzählbar ist
@@ -24,8 +24,9 @@
     + Zusammenhang Koordinatensysteme
 7. **Weiterführendes Wissen**
     + Beschränktheit, offene/abgeschlossene Mengen, Supremum, Infimum, Maximum, Minimum
+    + Relationen
+    + Siebformel, De Morgan
     + Probleme naiver Mengenlehre (Russel'sche Antinomie)
     + Axiomatisierung (Speziell ZFC, damit verbundene Probleme, Buchverweis)
-    + Relationen
 # Planung
 `Todo`
