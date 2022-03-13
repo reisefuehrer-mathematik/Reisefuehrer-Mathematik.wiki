@@ -23,9 +23,9 @@
     + Als Konstruktion neuer Menge; Paarung/Tupel
     + Zusammenhang Koordinatensysteme
 7. **Weiterführendes Wissen**
+    + Beschränktheit, offene/abgeschlossene Mengen, Supremum, Infimum, Maximum, Minimum
     + Probleme naiver Mengenlehre (Russel'sche Antinomie)
     + Axiomatisierung (Speziell ZFC, damit verbundene Probleme, Buchverweis)
     + Relationen
-    + Beschränktheit, offene/abgeschlossene Mengen, Supremum, Infimum, Maximum, Minimum
 # Planung
 `Todo`
