@@ -7,15 +7,6 @@
 
   <p align="center">
     Ein Buch, Arbeitsblätter und so viel mehr für den Mathematik-Unterricht.
-    <br />
-    <a href="https://github.com/Reisefuhrer-Mathematik/Reisefuehrer-Mathematik/wiki"><strong>Besuche unser Wiki »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/Reisefuhrer-Mathematik/reisefuehrer/releases/latest/download/buch.pdf">Buch runterladen</a>
-    &#8226;
-    <a href="https://github.com/Reisefuhrer-Mathematik/Reisefuehrer-Mathematik/releases">Alle Downloads</a>
-    &#8226;
-    <a href="https://github.com/Reisefuhrer-Mathematik/Reisefuehrer-Mathematik/discussions">Vorschläge machen</a>
   </p>
 </div>
 
