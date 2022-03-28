@@ -35,3 +35,5 @@
  28. [[Zufallsvariablen und Verteilungen\|kapitel: zufall]]
 # Für Autoren
  - [[Code Guidelines|Code-Guidelines]]
+ - [[Leitsätze|Leitsätze]]
+ - [[Arbeitsfluss|Arbeitsfluss]]
