@@ -36,3 +36,55 @@ Er sagt der Klasse, in welchem Ordner sich die Dateien des Buches befinden. Dies
 Damit die Informationen korrekt angezeigt werden können, muss allerdings zuvor das Buch kompiliert werden.
 
 Die Befehle `\sheet` und `\title` setzen lediglich die entsprechenden Informationen, damit `\maketitle` diese im Header anzeigen kann.
+
+# Lösungsdokumente
+Wer Aufgaben schreibt möchte sicher auch die Lösungen verfassen. In unserem Fall ist es dank LaTeX-Magie (:magic_wand:) trivial.
+Der Dokumentenklasse muss lediglich der Parameter `solution` übergeben werden:
+```latex
+\documentclass[solution]{uebungsblatt}
+```
+
+# Text-Kästen (mir fällt gerade kein besserer Name an, darf gerne angepasst werden)
+`TODO`
+
+# Aufgabentypen
+Um eine Aufgabe zu definieren, muss diese in einer `exercise`-Umgebung stehen.
+Nachfolgend findet sich eine Auflistung aller vordefinierten Aufgabentypen mit Beispielen.
+
+ 1. **Textaufgaben**
+    ```latex
+    \begin{exercise}
+        Beschreibe die Aufgabe hier.
+        \begin{answerbox}[.5in]
+            Und hier kommt dann die Lösung rein
+        \end{answerbox}
+    \end{exercise}
+    ```
+ 1. **Fließtext mit Auswahl**
+    ```latex
+    \begin{exercise}
+        Dies ist ein \textchoice[1]{Waschbär, Lückentext}.
+    \end{exercise}
+    ```
+ 1. **Lückentext**
+    ```latex
+    \begin{exercise}
+        Beschreibe die Aufgabe hier.
+        \begin{blanktext}[.5in]
+            Dies ist ein \blank{4cm}{Lückentext}.
+            \phony{Waschbär}
+        \end{blanktext}
+    \end{exercise}
+    ```
+ 1. **Multiple Choice**
+    ```latex
+    \begin{exercise}
+        Welche der folgenden Aussagen stimmen?
+        \begin{multiplechoice}
+            \item Alle
+            \citem Diese
+            \item Keine
+            \item Alle drei
+        \end{multiplechoice}
+    \end{exercise}
+    ```
