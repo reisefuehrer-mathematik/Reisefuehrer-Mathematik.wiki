@@ -1,5 +1,5 @@
 Im Folgenden sei beschrieben, wie der LaTeX-Code für Vorbereitungsblätter aussieht und welche Befehle dafür relevant sind.
-Dabei bezeichnet `<Kapitel>` das Kapitel, für das das Vorbereitungsblatt ist und `<kapitel>` ist der Name des Kapitels in Snake-Case und mit bereinigten Umlauten. Schrieben wir also das Kapitel "Einführung in Funktionen", so wäre im folgenden `<Kapitel>` gleich "Einführung Funktionen" und `<kapitel>` gleich "einfuehrung_in_funktionen". Des Weiteren bezeichne `<Nr>` die _zweistellige_ Blattnummer des Vorbereitungsblattes. Für Vorbereitungsblatt 2 wäre `<Nr>` also 02.
+Dabei bezeichnet `<Kapitel>` das Kapitel, für das das Vorbereitungsblatt ist und `<kapitel>` ist der Name des Kapitels in Snake-Case und mit bereinigten Umlauten. Schrieben wir also das Kapitel "Einführung in Funktionen", so wäre im folgenden `<Kapitel>` gleich "Einführung in Funktionen" und `<kapitel>` gleich "einfuehrung_in_funktionen". Des Weiteren bezeichne `<Nr>` die _zweistellige_ Blattnummer des Vorbereitungsblattes. Für Vorbereitungsblatt 2 wäre `<Nr>` also 02.
 
 # Dokument
 Die LaTeX-Datei ist in dem Ordner `vorbereitungsblaetter/<kapitel>/` mit dem Namen `blatt<Nr>.tex` zu erstellen.
