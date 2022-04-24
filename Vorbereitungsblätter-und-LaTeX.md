@@ -45,7 +45,45 @@ Der Dokumentenklasse muss lediglich der Parameter `solution` übergeben werden:
 ```
 
 # Text-Kästen (mir fällt gerade kein besserer Name an, darf gerne angepasst werden)
-`TODO`
+ - **Inhaltsangabe**
+    ```latex
+    \begin{contents}
+        Von diesem Block sollte es nur einen ganz am Anfang des Dokumentes geben.
+    \end{contents}
+    ```
+    ![inhaltsbox](https://user-images.githubusercontent.com/10571857/164975463-6d0ec31a-b83c-4acf-8a48-897a2174090a.png)
+    
+ - **Video**
+    ```latex
+    \video{Titel des Videos}{X}{Kapitel \ref{ext:sec:<name>} (ab Seite \pageref{ext:sec:<name>})}{<url>}
+    ```
+   ![videobox](https://user-images.githubusercontent.com/10571857/164975474-a3559944-d5a8-4394-b84a-0ecfb4bdd91d.png)
+
+ - **Definition**
+    ```latex
+    \begin{definition}
+        Definition wie sie im Buche steht.
+    \end{definition}
+    ```
+    ![definitionbox](https://user-images.githubusercontent.com/10571857/164975485-65d8645c-0ac6-45ce-8069-b3a0c350ceba.png)
+
+ - **Theorem**
+    ```latex
+    \begin{theorem}
+        Lemma wie es im Buche steht.
+    \end{theorem}
+    ```
+    ![theorembox](https://user-images.githubusercontent.com/10571857/164975496-60501cad-8b3b-4e68-b639-096b6e572368.png)
+
+
+ - **Bemerkung**
+    ```latex
+    \begin{remark}
+        Beispiel wie es im Buche steht.
+    \end{remark}
+    ```
+   ![bemerkungbox](https://user-images.githubusercontent.com/10571857/164975505-e8ef49d2-b8ec-47bf-a2c8-89618a3ae270.png)
+
 
 # Aufgabentypen
 Um eine Aufgabe zu definieren, muss diese in einer `exercise`-Umgebung stehen.
