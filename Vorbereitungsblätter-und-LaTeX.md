@@ -60,22 +60,33 @@ Nachfolgend findet sich eine Auflistung aller vordefinierten Aufgabentypen mit B
         \end{answerbox}
     \end{exercise}
     ```
+    Aufgabe | Lösung
+    --------|-------
+    ![textaufgabe](https://user-images.githubusercontent.com/10571857/164974743-9865c9f5-6293-4875-83b8-9c43884a03ea.png) | ![textaufgabe_loesung](https://user-images.githubusercontent.com/10571857/164974742-6c3b2631-24bb-4d95-8c81-b92d593d8bee.png)
+    
  1. **Fließtext mit Auswahl**
     ```latex
     \begin{exercise}
         Dies ist ein \textchoice[1]{Waschbär, Lückentext}.
     \end{exercise}
     ```
+    Aufgabe | Lösung
+    --------|-------
+    ![fliesstext_auswahl](https://user-images.githubusercontent.com/10571857/164974736-0390e5d4-9a52-42a1-9407-8c2d2a6c11f9.png) | ![fliesstext_auswahl_loesung](https://user-images.githubusercontent.com/10571857/164974737-357e8e22-317d-47c5-998d-2b99c15a942f.png)
+
  1. **Lückentext**
     ```latex
     \begin{exercise}
-        Beschreibe die Aufgabe hier.
-        \begin{blanktext}[.5in]
+        \begin{blanktext}
             Dies ist ein \blank{4cm}{Lückentext}.
             \phony{Waschbär}
         \end{blanktext}
     \end{exercise}
     ```
+    Aufgabe | Lösung
+    --------|-------
+    ![lueckentext_loesung](https://user-images.githubusercontent.com/10571857/164974698-b7a3c0c5-9935-451d-84b4-f30f41aa9d97.png) | ![lueckentext](https://user-images.githubusercontent.com/10571857/164974699-7d3210c3-620c-4a71-969c-eea31811db87.png)
+
  1. **Multiple Choice**
     ```latex
     \begin{exercise}
@@ -88,3 +99,7 @@ Nachfolgend findet sich eine Auflistung aller vordefinierten Aufgabentypen mit B
         \end{multiplechoice}
     \end{exercise}
     ```
+    Aufgabe | Lösung
+    --------|-------
+    ![multichoice](https://user-images.githubusercontent.com/10571857/164974623-514820c8-7321-4448-a64b-754c121ebde1.png) | ![multichoice_loesung](https://user-images.githubusercontent.com/10571857/164974624-e711e281-7685-4668-b766-9051823f3a66.png)
+
