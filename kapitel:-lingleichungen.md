@@ -17,9 +17,8 @@
     - Bestimmung des Achsenabschnitts
     - Bestimmung der Steigung
     - Interpolation (Geradengleichungen durch gegebene Punkte)
- 6. ***Zusatz:* Gruppentheorie**:
-    - Motivation und Definition
-    - Verweis auf Fachliteratur
+ 6. **Zusatz**:
+    - Gruppentheorie (Motivation, Definition, Verweis auf Fachliteratur)
 
 # Planung
 ``TODO``
