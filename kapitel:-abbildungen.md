@@ -25,4 +25,3 @@
 10. **Weiterführendes Wissen**:
     - Injektionen, Surjektionen, Bijektionen
     - Existenz der Umkehrabbildung
-    - Abzählbarkeit, Hilberts Hotel
