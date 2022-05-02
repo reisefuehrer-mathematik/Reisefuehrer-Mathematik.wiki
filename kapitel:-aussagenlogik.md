@@ -12,12 +12,14 @@
     - Wahrheitswertbestimmung
  4. **Äquivalenzumformungen**:
     - Aussagenlogische Äquivalenzen (De-Morgan, Idempotenz, ... )
- 5. ***Zusatz:* Beweistechniken**:
-    - Vollständige Induktion
+ 5. **Logisches Schlussfolgern**:
+    - Intuitiv Folgern und Schließen
+    - Direkter Beweis
+    - Fallunterscheidung
     - Widerspruchsbeweis
-    - Kontraposition
-    - Ringschluss
-    - Kettenschluss
+ 6. ***Zusatz**:
+    - Beweistechniken (Vollständige Induktion, Ringschluss, Schubfachprinzip, Indirekter Beweis)
+    - Vollständige Basen (zeigen, dass und/oder/nicht eine ist mittels DNF/KNF)
 
 # Planung
    - Wahrheitstabellen abschließen (Polish + Weiteres Beispiel einer Wahrheitstabelle + InANutShell fertigstellen)
