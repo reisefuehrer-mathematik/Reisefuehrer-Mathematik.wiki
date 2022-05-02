@@ -23,7 +23,8 @@
     + Als Konstruktion neuer Menge; Paarung/Tupel
     + Zusammenhang Koordinatensysteme
 7. **Weiterführendes Wissen**
-    + Beschränktheit, offene/abgeschlossene Mengen, Supremum, Infimum, Maximum, Minimum
+    + Abzählbarkeit
+    + Beschränktheit, offene/abgeschlossene Mengen (... Kugeln), Supremum, Infimum, Maximum, Minimum
     + Relationen
     + Siebformel, De Morgan
     + Probleme naiver Mengenlehre (Russel'sche Antinomie)
