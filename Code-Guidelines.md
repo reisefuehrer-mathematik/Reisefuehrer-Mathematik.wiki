@@ -4,10 +4,11 @@
 # Relevante Befehle
 Befehl | Beschreibung
 -------|-------------
-`\coloneqq` | Setzt `:=` und ist für "ist definiert als" zu verwenden.
+`\defas` | Setzt `:=` und ist für "ist definiert als" zu verwenden.
 `\coord{x}{y}` | Setzt Koordinaten als `(x \| y)`.
 `\enquote{<text>}` | Setzt den Parameter-Text in Anführungszeichen.
 `\vec{v}` | Setzt einen Vektor mit einem Pfeil drüber.
+`\calA`... `\calZ` | Für einzelne kaligrafische Buchstaben.
 
 ## Mengen
 Befehl      | Menge
