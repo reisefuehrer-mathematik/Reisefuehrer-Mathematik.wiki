@@ -1,3 +1,6 @@
+# LaTeX Sünden
+ * `$$...$$` sollte nicht verwendet werden für displaymath. Stattdessen bitt `\[...\]` nutzen
+
 # Relevante Befehle
 Befehl | Beschreibung
 -------|-------------
