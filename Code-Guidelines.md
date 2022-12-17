@@ -1,5 +1,5 @@
 # LaTeX Sünden
- * `$$...$$` sollte nicht verwendet werden für displaymath. Stattdessen bitt `\[...\]` nutzen
+ * `$$...$$` sollte nicht verwendet werden für displaymath. Stattdessen bitte `\[...\]` nutzen
 
 # Relevante Befehle
 Befehl | Beschreibung
